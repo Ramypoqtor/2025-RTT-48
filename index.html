@@ -1,12 +1,32 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <!---->
-    <h1>Ramy</h1>
-</body>
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div>
+                <h3>HOME</h3>
+                <div class="bigNumbers">
+                    <p id="homeNumber">0</p>
+                </div>
+                <div class="btns">
+                    <button class="plusOneHome" onclick="plusOneHome()">+1</button>
+                    <button class="plusTwoHome" onclick="plusTwoHome()">+2</button>
+                    <button class="plusThreeHome" onclick="plusThreeHome()">+3</button>
+                </div>
+            </div>
+            <div>
+                <h3>GUEST</h3>
+               <div class="bigNumbers">
+                    <p id="guestNumber">0</p>
+               </div>
+                <div class="btns">
+                    <button class="plusOneGuest" onclick="plusOneGuest()">+1</button>
+                    <button class="plusTwoGuest" onclick="plusTwoGuest()">+2</button>
+                    <button class="plusThreeGuest" onclick="plusThreeGuest()">+3</button>
+                </div>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
 </html>
